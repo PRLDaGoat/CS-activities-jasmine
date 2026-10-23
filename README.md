@@ -41,4 +41,5 @@ Student 3:Dennise Kristof Lim (Coder/Tester - Display and Report of Found Items,
 
 PROJECT PROPOSAL(DRAFT):
 [Q1_LimRoblesPadillo_J_projproposal. (2).pdf](https://github.com/user-attachments/files/32436485/Q1_LimRoblesPadillo_J_projproposal.2.pdf)
-
+2ND DRAFT:
+[draft2projProposal.pdf](https://github.com/user-attachments/files/33850899/draft2projProposal.pdf)
