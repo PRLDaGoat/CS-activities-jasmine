@@ -33,6 +33,12 @@ This file lists all the updates made to our School Lost & Found System project.
 
 ---
 
-## Version v1.2.0 - October 23, 2026
+## Version v1.3.0 - October 23, 2026
 - Looked at the comments about our 1st draft
 - Added the 2nd draft for the project proposal
+
+---
+
+## Version v1.4.0 - November 25,2026
+- improved the project proposal
+- added the revised proposal in README.md
