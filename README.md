@@ -43,3 +43,5 @@ PROJECT PROPOSAL(DRAFT):
 [Q1_LimRoblesPadillo_J_projproposal. (2).pdf](https://github.com/user-attachments/files/32436485/Q1_LimRoblesPadillo_J_projproposal.2.pdf)
 2ND DRAFT:
 [draft2projProposal.pdf](https://github.com/user-attachments/files/33850899/draft2projProposal.pdf)
+REVISED PROPOSAL:
+[reviseddraftprojProposal .pdf](https://github.com/user-attachments/files/35376693/reviseddraftprojProposal.pdf)
